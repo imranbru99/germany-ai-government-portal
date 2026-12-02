@@ -1,0 +1,1012 @@
+{
+  "name": "Germany",
+  "slug": "germany",
+  "iso2": "DE",
+  "accent": "#DD0000",
+  "capital": "Berlin",
+  "officialName": "Bundesrepublik Deutschland",
+  "tagline": "Berlin and the Länder, through Chancellor Friedrich Merz's cabinet.",
+  "population": "About 83 million",
+  "departmentsOnline": 17,
+  "languages": [
+    "German"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "The Merz federal cabinet, including digital modernisation and research in space.",
+    "Land, Kreis and municipality.",
+    "The electronic ID, Elterngeld and the health ministry stay on their own desks."
+  ],
+  "priorityServices": [
+    "kanzleramt",
+    "finanzen",
+    "inneres",
+    "auswaertiges",
+    "verteidigung",
+    "wirtschaft"
+  ],
+  "nationalFocus": "Keep statutory health with the health ministry and the Krankenkassen, and schools with the education and family ministry plus the Land.",
+  "geo": {
+    "levels": [
+      "Land",
+      "Kreis",
+      "Gemeinde"
+    ],
+    "regions": [
+      {
+        "name": "Berlin",
+        "districts": [
+          {
+            "name": "Berlin",
+            "areas": [
+              "Mitte",
+              "Neukölln",
+              "Pankow",
+              "Charlottenburg-Wilmersdorf"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bayern",
+        "districts": [
+          {
+            "name": "München",
+            "areas": [
+              "München",
+              "Garching"
+            ]
+          },
+          {
+            "name": "Nürnberg",
+            "areas": [
+              "Nürnberg",
+              "Fürth"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nordrhein-Westfalen",
+        "districts": [
+          {
+            "name": "Köln",
+            "areas": [
+              "Köln",
+              "Leverkusen"
+            ]
+          },
+          {
+            "name": "Düsseldorf",
+            "areas": [
+              "Düsseldorf",
+              "Neuss"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Baden-Württemberg",
+        "districts": [
+          {
+            "name": "Stuttgart",
+            "areas": [
+              "Stuttgart",
+              "Esslingen"
+            ]
+          },
+          {
+            "name": "Karlsruhe",
+            "areas": [
+              "Karlsruhe",
+              "Pforzheim"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Niedersachsen",
+        "districts": [
+          {
+            "name": "Hannover",
+            "areas": [
+              "Hannover",
+              "Langenhagen"
+            ]
+          },
+          {
+            "name": "Braunschweig",
+            "areas": [
+              "Braunschweig",
+              "Wolfenbüttel"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hamburg",
+        "districts": [
+          {
+            "name": "Hamburg",
+            "areas": [
+              "Hamburg-Mitte",
+              "Altona",
+              "Wandsbek"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sachsen",
+        "districts": [
+          {
+            "name": "Dresden",
+            "areas": [
+              "Dresden",
+              "Radebeul"
+            ]
+          },
+          {
+            "name": "Leipzig",
+            "areas": [
+              "Leipzig",
+              "Markkleeberg"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hessen",
+        "districts": [
+          {
+            "name": "Frankfurt am Main",
+            "areas": [
+              "Frankfurt",
+              "Offenbach"
+            ]
+          },
+          {
+            "name": "Kassel",
+            "areas": [
+              "Kassel",
+              "Baunatal"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal parliamentary republic. The federal president is head of state and the federal chancellor, elected by the Bundestag, leads the federal government.",
+  "executive": "Federal President Frank-Walter Steinmeier is head of state and Federal Chancellor Friedrich Merz leads the federal government. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Germany services for Chancellor Friedrich Merz: the federal health ministry, education and family affairs, digital modernisation, and the Länder, from Berlin to the sixteen states.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Merz_cabinet",
+    "https://www.bundesregierung.de/"
+  ],
+  "ministries": [
+    {
+      "slug": "kanzleramt",
+      "name": "Bundeskanzleramt (Federal Chancellery)",
+      "description": "Bundeskanzleramt (Federal Chancellery) is the desk residents of Bundesrepublik Deutschland use for Kabinettsbeschluss, Petition an das Kanzleramt, and Regierungsbefragung. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Kabinettsbeschluss",
+          "description": "Kabinettsbeschluss is a live service of Bundeskanzleramt (Federal Chancellery). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Petition an das Kanzleramt",
+          "description": "Petition an das Kanzleramt is a live service of Bundeskanzleramt (Federal Chancellery). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Regierungsbefragung",
+          "description": "Regierungsbefragung is a live service of Bundeskanzleramt (Federal Chancellery). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kabinettsbeschluss file was sent back because the name on the form does not match the civil register used by Bundeskanzleramt (Federal Chancellery).",
+        "The receipt for Petition an das Kanzleramt is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Regierungsbefragung without travelling twice."
+      ],
+      "documentTips": [
+        "For Kabinettsbeschluss, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Petition an das Kanzleramt, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kabinettsbeschluss",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundeskanzleramt (Federal Chancellery). Ask whether Kabinettsbeschluss is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kabinettsbeschluss with the name and date already held for Petition an das Kanzleramt."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Regierungsbefragung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finanzen",
+      "name": "Bundesministerium der Finanzen (Finance)",
+      "description": "Bundesministerium der Finanzen (Finance) is the desk residents of Bundesrepublik Deutschland use for Einkommensteuerbescheid, Lohnsteuer, and Unbedenklichkeitsbescheinigung. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Einkommensteuerbescheid",
+          "description": "Einkommensteuerbescheid is a live service of Bundesministerium der Finanzen (Finance). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Lohnsteuer",
+          "description": "Lohnsteuer is a live service of Bundesministerium der Finanzen (Finance). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Unbedenklichkeitsbescheinigung",
+          "description": "Unbedenklichkeitsbescheinigung is a live service of Bundesministerium der Finanzen (Finance). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Einkommensteuerbescheid file was sent back because the name on the form does not match the civil register used by Bundesministerium der Finanzen (Finance).",
+        "The receipt for Lohnsteuer is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Unbedenklichkeitsbescheinigung without travelling twice."
+      ],
+      "documentTips": [
+        "For Einkommensteuerbescheid, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Lohnsteuer, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Einkommensteuerbescheid",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium der Finanzen (Finance). Ask whether Einkommensteuerbescheid is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Einkommensteuerbescheid with the name and date already held for Lohnsteuer."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Unbedenklichkeitsbescheinigung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "inneres",
+      "name": "Bundesministerium des Innern (Interior)",
+      "description": "Bundesministerium des Innern (Interior) is the desk residents of Bundesrepublik Deutschland use for Personalausweis, Reisepass, and Führungszeugnis. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Personalausweis",
+          "description": "Personalausweis is a live service of Bundesministerium des Innern (Interior). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Reisepass",
+          "description": "Reisepass is a live service of Bundesministerium des Innern (Interior). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Führungszeugnis",
+          "description": "Führungszeugnis is a live service of Bundesministerium des Innern (Interior). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Personalausweis file was sent back because the name on the form does not match the civil register used by Bundesministerium des Innern (Interior).",
+        "The receipt for Reisepass is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Führungszeugnis without travelling twice."
+      ],
+      "documentTips": [
+        "For Personalausweis, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Reisepass, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Personalausweis",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium des Innern (Interior). Ask whether Personalausweis is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Personalausweis with the name and date already held for Reisepass."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Führungszeugnis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "auswaertiges",
+      "name": "Auswärtiges Amt (Foreign Affairs)",
+      "description": "Auswärtiges Amt (Foreign Affairs) is the desk residents of Bundesrepublik Deutschland use for Konsularische Beurkundung, Apostille, and Registrierung im Ausland. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Konsularische Beurkundung",
+          "description": "Konsularische Beurkundung is a live service of Auswärtiges Amt (Foreign Affairs). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apostille",
+          "description": "Apostille is a live service of Auswärtiges Amt (Foreign Affairs). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registrierung im Ausland",
+          "description": "Registrierung im Ausland is a live service of Auswärtiges Amt (Foreign Affairs). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Konsularische Beurkundung file was sent back because the name on the form does not match the civil register used by Auswärtiges Amt (Foreign Affairs).",
+        "The receipt for Apostille is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Registrierung im Ausland without travelling twice."
+      ],
+      "documentTips": [
+        "For Konsularische Beurkundung, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Apostille, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Konsularische Beurkundung",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Auswärtiges Amt (Foreign Affairs). Ask whether Konsularische Beurkundung is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Konsularische Beurkundung with the name and date already held for Apostille."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Registrierung im Ausland."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "verteidigung",
+      "name": "Bundesministerium der Verteidigung (Defence)",
+      "description": "Bundesministerium der Verteidigung (Defence) is the desk residents of Bundesrepublik Deutschland use for Wehrdienst, Reservistenbescheid, and Versorgung nach dem Soldatenversorgungsgesetz. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Wehrdienst",
+          "description": "Wehrdienst is a live service of Bundesministerium der Verteidigung (Defence). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Reservistenbescheid",
+          "description": "Reservistenbescheid is a live service of Bundesministerium der Verteidigung (Defence). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Versorgung nach dem Soldatenversorgungsgesetz",
+          "description": "Versorgung nach dem Soldatenversorgungsgesetz is a live service of Bundesministerium der Verteidigung (Defence). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Wehrdienst file was sent back because the name on the form does not match the civil register used by Bundesministerium der Verteidigung (Defence).",
+        "The receipt for Reservistenbescheid is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Versorgung nach dem Soldatenversorgungsgesetz without travelling twice."
+      ],
+      "documentTips": [
+        "For Wehrdienst, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Reservistenbescheid, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Wehrdienst",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium der Verteidigung (Defence). Ask whether Wehrdienst is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Wehrdienst with the name and date already held for Reservistenbescheid."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Versorgung nach dem Soldatenversorgungsgesetz."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "wirtschaft",
+      "name": "Bundesministerium für Wirtschaft und Energie (Economic Affairs and Energy)",
+      "description": "Bundesministerium für Wirtschaft und Energie (Economic Affairs and Energy) is the desk residents of Bundesrepublik Deutschland use for Gewerbeanmeldung, Förderbescheid Energie, and Außenwirtschaftsgenehmigung. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Gewerbeanmeldung",
+          "description": "Gewerbeanmeldung is a live service of Bundesministerium für Wirtschaft und Energie (Economic Affairs and Energy). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Förderbescheid Energie",
+          "description": "Förderbescheid Energie is a live service of Bundesministerium für Wirtschaft und Energie (Economic Affairs and Energy). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Außenwirtschaftsgenehmigung",
+          "description": "Außenwirtschaftsgenehmigung is a live service of Bundesministerium für Wirtschaft und Energie (Economic Affairs and Energy). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Gewerbeanmeldung file was sent back because the name on the form does not match the civil register used by Bundesministerium für Wirtschaft und Energie (Economic Affairs and Energy).",
+        "The receipt for Förderbescheid Energie is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Außenwirtschaftsgenehmigung without travelling twice."
+      ],
+      "documentTips": [
+        "For Gewerbeanmeldung, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Förderbescheid Energie, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Gewerbeanmeldung",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium für Wirtschaft und Energie (Economic Affairs and Energy). Ask whether Gewerbeanmeldung is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Gewerbeanmeldung with the name and date already held for Förderbescheid Energie."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Außenwirtschaftsgenehmigung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "forschung",
+      "name": "Bundesministerium für Forschung, Technologie und Raumfahrt (Research, Technology and Space)",
+      "description": "Bundesministerium für Forschung, Technologie und Raumfahrt (Research, Technology and Space) is the desk residents of Bundesrepublik Deutschland use for Projektförderung, Raumfahrtprogramm, and Forschungszulage. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "University",
+      "services": [
+        {
+          "name": "Projektförderung",
+          "description": "Projektförderung is a live service of Bundesministerium für Forschung, Technologie und Raumfahrt (Research, Technology and Space). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Raumfahrtprogramm",
+          "description": "Raumfahrtprogramm is a live service of Bundesministerium für Forschung, Technologie und Raumfahrt (Research, Technology and Space). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Forschungszulage",
+          "description": "Forschungszulage is a live service of Bundesministerium für Forschung, Technologie und Raumfahrt (Research, Technology and Space). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Projektförderung file was sent back because the name on the form does not match the civil register used by Bundesministerium für Forschung, Technologie und Raumfahrt (Research, Technology and Space).",
+        "The receipt for Raumfahrtprogramm is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Forschungszulage without travelling twice."
+      ],
+      "documentTips": [
+        "For Projektförderung, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Raumfahrtprogramm, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Projektförderung",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium für Forschung, Technologie und Raumfahrt (Research, Technology and Space). Ask whether Projektförderung is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Projektförderung with the name and date already held for Raumfahrtprogramm."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Forschungszulage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justiz",
+      "name": "Bundesministerium der Justiz und für Verbraucherschutz (Justice and Consumer Protection)",
+      "description": "Bundesministerium der Justiz und für Verbraucherschutz (Justice and Consumer Protection) is the desk residents of Bundesrepublik Deutschland use for Bundeszentralregisterauszug, Verbraucherbeschwerde, and Gesetzgebungsverfahren. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Bundeszentralregisterauszug",
+          "description": "Bundeszentralregisterauszug is a live service of Bundesministerium der Justiz und für Verbraucherschutz (Justice and Consumer Protection). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Verbraucherbeschwerde",
+          "description": "Verbraucherbeschwerde is a live service of Bundesministerium der Justiz und für Verbraucherschutz (Justice and Consumer Protection). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Gesetzgebungsverfahren",
+          "description": "Gesetzgebungsverfahren is a live service of Bundesministerium der Justiz und für Verbraucherschutz (Justice and Consumer Protection). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Bundeszentralregisterauszug file was sent back because the name on the form does not match the civil register used by Bundesministerium der Justiz und für Verbraucherschutz (Justice and Consumer Protection).",
+        "The receipt for Verbraucherbeschwerde is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Gesetzgebungsverfahren without travelling twice."
+      ],
+      "documentTips": [
+        "For Bundeszentralregisterauszug, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Verbraucherbeschwerde, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Bundeszentralregisterauszug",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium der Justiz und für Verbraucherschutz (Justice and Consumer Protection). Ask whether Bundeszentralregisterauszug is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Bundeszentralregisterauszug with the name and date already held for Verbraucherbeschwerde."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Gesetzgebungsverfahren."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bildung",
+      "name": "Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend (Education, Family, Senior Citizens, Women and Youth)",
+      "description": "Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend (Education, Family, Senior Citizens, Women and Youth) is the desk residents of Bundesrepublik Deutschland use for Elterngeld, BAföG, and Bundesausbildungsförderung. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Elterngeld",
+          "description": "Elterngeld is a live service of Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend (Education, Family, Senior Citizens, Women and Youth). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "BAföG",
+          "description": "BAföG is a live service of Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend (Education, Family, Senior Citizens, Women and Youth). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Bundesausbildungsförderung",
+          "description": "Bundesausbildungsförderung is a live service of Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend (Education, Family, Senior Citizens, Women and Youth). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Elterngeld file was sent back because the name on the form does not match the civil register used by Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend (Education, Family, Senior Citizens, Women and Youth).",
+        "The receipt for BAföG is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Bundesausbildungsförderung without travelling twice."
+      ],
+      "documentTips": [
+        "For Elterngeld, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For BAföG, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Elterngeld",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend (Education, Family, Senior Citizens, Women and Youth). Ask whether Elterngeld is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Elterngeld with the name and date already held for BAföG."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Bundesausbildungsförderung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "arbeit",
+      "name": "Bundesministerium für Arbeit und Soziales (Labour and Social Affairs)",
+      "description": "Bundesministerium für Arbeit und Soziales (Labour and Social Affairs) is the desk residents of Bundesrepublik Deutschland use for Rentenbescheid, Arbeitslosengeld, and Betriebsprüfung. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Rentenbescheid",
+          "description": "Rentenbescheid is a live service of Bundesministerium für Arbeit und Soziales (Labour and Social Affairs). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Arbeitslosengeld",
+          "description": "Arbeitslosengeld is a live service of Bundesministerium für Arbeit und Soziales (Labour and Social Affairs). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Betriebsprüfung",
+          "description": "Betriebsprüfung is a live service of Bundesministerium für Arbeit und Soziales (Labour and Social Affairs). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Rentenbescheid file was sent back because the name on the form does not match the civil register used by Bundesministerium für Arbeit und Soziales (Labour and Social Affairs).",
+        "The receipt for Arbeitslosengeld is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Betriebsprüfung without travelling twice."
+      ],
+      "documentTips": [
+        "For Rentenbescheid, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Arbeitslosengeld, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Rentenbescheid",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium für Arbeit und Soziales (Labour and Social Affairs). Ask whether Rentenbescheid is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Rentenbescheid with the name and date already held for Arbeitslosengeld."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Betriebsprüfung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digitales",
+      "name": "Bundesministerium für Digitales und Staatsmodernisierung (Digital Transformation and Government Modernisation)",
+      "description": "Bundesministerium für Digitales und Staatsmodernisierung (Digital Transformation and Government Modernisation) is the desk residents of Bundesrepublik Deutschland use for BundID, Digitalcheck, and Registermodernisierung. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Radio",
+      "services": [
+        {
+          "name": "BundID",
+          "description": "BundID is a live service of Bundesministerium für Digitales und Staatsmodernisierung (Digital Transformation and Government Modernisation). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Digitalcheck",
+          "description": "Digitalcheck is a live service of Bundesministerium für Digitales und Staatsmodernisierung (Digital Transformation and Government Modernisation). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registermodernisierung",
+          "description": "Registermodernisierung is a live service of Bundesministerium für Digitales und Staatsmodernisierung (Digital Transformation and Government Modernisation). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A BundID file was sent back because the name on the form does not match the civil register used by Bundesministerium für Digitales und Staatsmodernisierung (Digital Transformation and Government Modernisation).",
+        "The receipt for Digitalcheck is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Registermodernisierung without travelling twice."
+      ],
+      "documentTips": [
+        "For BundID, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Digitalcheck, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File BundID",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium für Digitales und Staatsmodernisierung (Digital Transformation and Government Modernisation). Ask whether BundID is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for BundID with the name and date already held for Digitalcheck."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Registermodernisierung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "verkehr",
+      "name": "Bundesministerium für Verkehr (Transport)",
+      "description": "Bundesministerium für Verkehr (Transport) is the desk residents of Bundesrepublik Deutschland use for Führerschein, Fahrzeugzulassung, and Deutschlandticket-Beschwerde. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Train",
+      "services": [
+        {
+          "name": "Führerschein",
+          "description": "Führerschein is a live service of Bundesministerium für Verkehr (Transport). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fahrzeugzulassung",
+          "description": "Fahrzeugzulassung is a live service of Bundesministerium für Verkehr (Transport). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Deutschlandticket-Beschwerde",
+          "description": "Deutschlandticket-Beschwerde is a live service of Bundesministerium für Verkehr (Transport). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Führerschein file was sent back because the name on the form does not match the civil register used by Bundesministerium für Verkehr (Transport).",
+        "The receipt for Fahrzeugzulassung is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Deutschlandticket-Beschwerde without travelling twice."
+      ],
+      "documentTips": [
+        "For Führerschein, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Fahrzeugzulassung, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Führerschein",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium für Verkehr (Transport). Ask whether Führerschein is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Führerschein with the name and date already held for Fahrzeugzulassung."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Deutschlandticket-Beschwerde."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "umwelt",
+      "name": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (Environment and Nuclear Safety)",
+      "description": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (Environment and Nuclear Safety) is the desk residents of Bundesrepublik Deutschland use for Immissionsschutzgenehmigung, Atomrechtliche Aufsicht, and Naturschutzausnahme. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Immissionsschutzgenehmigung",
+          "description": "Immissionsschutzgenehmigung is a live service of Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (Environment and Nuclear Safety). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Atomrechtliche Aufsicht",
+          "description": "Atomrechtliche Aufsicht is a live service of Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (Environment and Nuclear Safety). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Naturschutzausnahme",
+          "description": "Naturschutzausnahme is a live service of Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (Environment and Nuclear Safety). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Immissionsschutzgenehmigung file was sent back because the name on the form does not match the civil register used by Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (Environment and Nuclear Safety).",
+        "The receipt for Atomrechtliche Aufsicht is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Naturschutzausnahme without travelling twice."
+      ],
+      "documentTips": [
+        "For Immissionsschutzgenehmigung, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Atomrechtliche Aufsicht, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Immissionsschutzgenehmigung",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (Environment and Nuclear Safety). Ask whether Immissionsschutzgenehmigung is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Immissionsschutzgenehmigung with the name and date already held for Atomrechtliche Aufsicht."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Naturschutzausnahme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gesundheit",
+      "name": "Bundesministerium für Gesundheit (Health)",
+      "description": "Bundesministerium für Gesundheit (Health) is the desk residents of Bundesrepublik Deutschland use for Elektronische Patientenakte, Krankenkassenmitgliedschaft, and Impfpass. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Elektronische Patientenakte",
+          "description": "Elektronische Patientenakte is a live service of Bundesministerium für Gesundheit (Health). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Krankenkassenmitgliedschaft",
+          "description": "Krankenkassenmitgliedschaft is a live service of Bundesministerium für Gesundheit (Health). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Impfpass",
+          "description": "Impfpass is a live service of Bundesministerium für Gesundheit (Health). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Elektronische Patientenakte file was sent back because the name on the form does not match the civil register used by Bundesministerium für Gesundheit (Health).",
+        "The receipt for Krankenkassenmitgliedschaft is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Impfpass without travelling twice."
+      ],
+      "documentTips": [
+        "For Elektronische Patientenakte, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Krankenkassenmitgliedschaft, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Elektronische Patientenakte",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium für Gesundheit (Health). Ask whether Elektronische Patientenakte is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Elektronische Patientenakte with the name and date already held for Krankenkassenmitgliedschaft."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Impfpass."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "landwirtschaft",
+      "name": "Bundesministerium für Landwirtschaft, Ernährung und Heimat (Agriculture, Food and Regional Identity)",
+      "description": "Bundesministerium für Landwirtschaft, Ernährung und Heimat (Agriculture, Food and Regional Identity) is the desk residents of Bundesrepublik Deutschland use for Direktzahlung, Lebensmittelkennzeichnung, and Tierseuchenmeldung. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Direktzahlung",
+          "description": "Direktzahlung is a live service of Bundesministerium für Landwirtschaft, Ernährung und Heimat (Agriculture, Food and Regional Identity). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Lebensmittelkennzeichnung",
+          "description": "Lebensmittelkennzeichnung is a live service of Bundesministerium für Landwirtschaft, Ernährung und Heimat (Agriculture, Food and Regional Identity). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tierseuchenmeldung",
+          "description": "Tierseuchenmeldung is a live service of Bundesministerium für Landwirtschaft, Ernährung und Heimat (Agriculture, Food and Regional Identity). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Direktzahlung file was sent back because the name on the form does not match the civil register used by Bundesministerium für Landwirtschaft, Ernährung und Heimat (Agriculture, Food and Regional Identity).",
+        "The receipt for Lebensmittelkennzeichnung is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Tierseuchenmeldung without travelling twice."
+      ],
+      "documentTips": [
+        "For Direktzahlung, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Lebensmittelkennzeichnung, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Direktzahlung",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium für Landwirtschaft, Ernährung und Heimat (Agriculture, Food and Regional Identity). Ask whether Direktzahlung is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Direktzahlung with the name and date already held for Lebensmittelkennzeichnung."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Tierseuchenmeldung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "entwicklung",
+      "name": "Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (Economic Cooperation and Development)",
+      "description": "Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (Economic Cooperation and Development) is the desk residents of Bundesrepublik Deutschland use for Entwicklungsvorhaben, Partnerlandakte, and Förderrichtlinie. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Entwicklungsvorhaben",
+          "description": "Entwicklungsvorhaben is a live service of Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (Economic Cooperation and Development). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Partnerlandakte",
+          "description": "Partnerlandakte is a live service of Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (Economic Cooperation and Development). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Förderrichtlinie",
+          "description": "Förderrichtlinie is a live service of Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (Economic Cooperation and Development). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Entwicklungsvorhaben file was sent back because the name on the form does not match the civil register used by Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (Economic Cooperation and Development).",
+        "The receipt for Partnerlandakte is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Förderrichtlinie without travelling twice."
+      ],
+      "documentTips": [
+        "For Entwicklungsvorhaben, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Partnerlandakte, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Entwicklungsvorhaben",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (Economic Cooperation and Development). Ask whether Entwicklungsvorhaben is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Entwicklungsvorhaben with the name and date already held for Partnerlandakte."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Förderrichtlinie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "wohnen",
+      "name": "Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen (Housing and Building)",
+      "description": "Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen (Housing and Building) is the desk residents of Bundesrepublik Deutschland use for Wohngeld, Städtebauförderung, and Baugenehmigung. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Wohngeld",
+          "description": "Wohngeld is a live service of Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen (Housing and Building). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Städtebauförderung",
+          "description": "Städtebauförderung is a live service of Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen (Housing and Building). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Baugenehmigung",
+          "description": "Baugenehmigung is a live service of Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen (Housing and Building). The counter in Bundesrepublik Deutschland records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Wohngeld file was sent back because the name on the form does not match the civil register used by Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen (Housing and Building).",
+        "The receipt for Städtebauförderung is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Baugenehmigung without travelling twice."
+      ],
+      "documentTips": [
+        "For Wohngeld, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Städtebauförderung, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Wohngeld",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen (Housing and Building). Ask whether Wohngeld is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Wohngeld with the name and date already held for Städtebauförderung."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Baugenehmigung."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
